@@ -1,0 +1,13 @@
+
+> next-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 543ms
+
+○ Compiling / ...
+ GET / 200 in 8.4s (next.js: 7.8s, application-code: 550ms)
+ GET / 200 in 71ms (next.js: 5ms, application-code: 66ms)
+ GET / 200 in 69ms (next.js: 4ms, application-code: 65ms)
